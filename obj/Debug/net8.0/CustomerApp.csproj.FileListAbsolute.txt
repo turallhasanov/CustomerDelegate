@@ -1,0 +1,14 @@
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\bin\Debug\net8.0\CustomerApp.exe
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\bin\Debug\net8.0\CustomerApp.deps.json
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\bin\Debug\net8.0\CustomerApp.runtimeconfig.json
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\bin\Debug\net8.0\CustomerApp.dll
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\bin\Debug\net8.0\CustomerApp.pdb
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\CustomerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\CustomerApp.AssemblyInfoInputs.cache
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\CustomerApp.AssemblyInfo.cs
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\CustomerApp.csproj.CoreCompileInputs.cache
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\CustomerApp.dll
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\refint\CustomerApp.dll
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\CustomerApp.pdb
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\CustomerApp.genruntimeconfig.cache
+C:\Users\turalvh\source\repos\CustomerApp\CustomerApp\obj\Debug\net8.0\ref\CustomerApp.dll
